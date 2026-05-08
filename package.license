@@ -1,0 +1,4 @@
+# /etc/portage/package.license
+
+www-client/google-chrome google-chrome
+app-editors/vscode Microsoft-vscode
